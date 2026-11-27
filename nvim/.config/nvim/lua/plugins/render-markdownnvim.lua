@@ -4,5 +4,9 @@ return {
     lazy = false,
     opts = {
       render_modes = true,
+      heading = {
+        backgrounds = {},
+      }
     },
 }
+
